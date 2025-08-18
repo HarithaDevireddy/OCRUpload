@@ -1,0 +1,32 @@
+{
+    "FacturaNo": "71068",
+    "Aduana": "071",
+    "FechaEntrada": "18/03/2009",
+    "Partidas": [
+        {
+            "Modelo": "50.000",
+            "Descripcion": "CUBRE BARBA DE 100% POLIPROPILENO",
+            "Complemento2": "NOM-004-SCFI-2006",
+            "ValorUSD": "74.30",
+            "Complemento1": "VIII"
+        },
+        {
+            "Codigo": "400.000 USA",
+            "Modelo": "400.000",
+            "Descripcion": "HOJAS DE NAVAJAS PARA CUTTER",
+            "ValorUSD": "90.18250",
+            "Complemento1": "TL USA"
+        },
+        {
+            "Codigo": "1.000",
+            "Modelo": "8741\n8741\n8741.00",
+            "Descripcion": "PROYECTOR MULTIMEDIA",
+            "Complemento2": "NOM-024-SCFI-1998",
+            "ValorUSD": "8741\n8741\n8741.00",
+            "Complemento1": "VIII"
+        }
+    ],
+    "FechaPago": "18/03/2009",
+    "RFC": "TTA020502DT6",
+    "CURP": "NUAJ680527HCHXLS05"
+}
