@@ -1,13 +1,1 @@
-{
-  "type": "service_account",
-  "project_id": "ped-ocr-analysis",
-  "private_key_id": "10b89796c7666002a1f53cb1ff4988d7d60f069f",
-  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDmDY+1eDCU34HP\nOEf4HCVccA17sGrnAe/WqweTCZEMkXhgZMdtNpcRa9O1a2QkGsYubadbX5LY7IEO\nFrP+yzchuxaF1AWcaxe83uPo29/r/1svq/LVolXZ9U3qx4F1GIahCGhJ1eV1OHOJ\nlAklqPvzorv8W5INWaHEAHcJzun2Zai7Gagm95HqfVUYat9NyumBgTpFYmnlHpb4\nlZRutp6YZ8HK70+fWZWLK/HZveekx3vJBstm3Kjp39z3Dm/SrMDQR0bhURU1YPs6\n/JYTmnp0z0WOmBb97v6wui6XG3zzSCiaPPs4MxS+uYJY9I1jSoYSd8colraw0rie\n7bFUHattAgMBAAECggEAWF96RpxCkVXgwFEe+HUbdwyGaW7mShJo5z5xHO9OXJUf\nOGxOXapcUvFodOcpo2LzoY82/HdU6mbD1r0q7OR0q8z6RHOjqihLiJ7YzzFzre08\nwq3bjWycbSt6AIgeN3Sx9vdLVJ3J1QNYAtAuyVxGWRu4+iLVErLNXQVOtSJapu9A\n3DjXvWFnBvrZHJLRwtlYkYSnbIdCZ3pdSj+XyygdG0gI3ODFkyPyC/qhxI+v2nQs\nmdPhQ2XRCZalauw+9UxkDG3sUSHq4Fcu8T0mHJHGdwHzbfzGpzDCZFfB7pul4x5i\nWMXlrsQFxA8csLlXZVurymcWn016F5OTM3jyKlBUowKBgQD6hjdKZaFJbqCgJ9D4\nBdZEQCBurUTZOgwxRKiqDwwZwtBCT9Pi/G5YVM4enqoGZfG20gVIO7tBmxeX6fML\ndHXpbSiNNcWZkwfFQ+QeGJIcWFncOjWyPqdz6YDz0Nku5vWJKNS8Jt97GtakJ8A+\n0lY7RGLtF8jFulwlBl3MguYx5wKBgQDrFMzZjkyft20TJdWn6ePIHq+EJxmA4QoA\nF39rYBQwP24ucWenZD1Fw9NM9l+1RmE/JVbjHJQQxha8XSxLI6T/4WTpYXQ09vnn\nDrtKQqGNaaZDGfF27IaOYceomhnZXZpSdG4NlzMLhdQ6STOyEGl/zuQeVCPYx/75\nvT0hSt51iwKBgDLEujWwbMP10EVEbFumyyofmLL1GAuxcMEXOdrkm74otY2KodTQ\n9Qeff/nCi5AqXpZ+7yUZPbRo2polheRfYHnCbkJXkEiz/BIk1PioYAuwd91iSnlp\nqwOZYVGHlEul8EIwbRQICKfo43B2wcW5WFJAZI/Jjx1Ky9uQ87c7G60nAoGBANiN\nAaOLTRR38NeJq8aRU04ezkorhnfNVdv9yVfNWuuTEtlfiD+PvE3O9Y/ZCRNA8QYt\nTFvMEK1e/MSqA8p33GAGbmH6bwT3Wf+591eSB6Xv48O+W0vU2KLCehzbT+KHMkiw\njkygstnzfyvuENv/+F9O4574nUjt+vhtlalcgY6/AoGBANjvIDqPjpSk3yKc+zJh\naSnEG2KYMK7EPc3jgqJBpuXmNJMNp3HeVYTMYLJXxiWLpugMisLf04HlKyF6PUj0\nmdVadj62ynPxwIdwloDc3djE9dWoBelynqyUsvFOavNm6LPb74zcX1Em1O2SgHok\npqFQF93Y7AcASdJxdztZjucj\n-----END PRIVATE KEY-----\n",
-  "client_email": "pedserviceaccount@ped-ocr-analysis.iam.gserviceaccount.com",
-  "client_id": "109026000059409933892",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/pedserviceaccount%40ped-ocr-analysis.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
-}
+
